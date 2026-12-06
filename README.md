@@ -3,7 +3,7 @@ I am making game mods (mainly for Beat Saber) and small tools that I usually use
 
 ## Some notable projects of mine ⬇
 ### Beat Saber Related
-[QuestPatcher CN](https://github.com/BeatSaberCN/QuestPatcher): A special version of the original [QuestPatcher](https://github.com/Lauriethefish/QuestPatcher) with additional features built specifically for modding Quest Beat Saber
+[QuestPatcher BS](https://github.com/BeatSaberCN/QuestPatcher): A special version of the original [QuestPatcher](https://github.com/Lauriethefish/QuestPatcher) with additional features built specifically for modding Quest Beat Saber
 
 [BeatSaberOffsetMigrator](https://github.com/qe201020335/BeatSaberOffsetMigrator): A solution to the controller offset problem caused by the Unity Update (It was **_The Solution_** before they fixed it in 1.40.0)
 
